@@ -1,1 +1,11 @@
+{
+  "name": "render-node-xui",
+  "version": "1.0.0",
+  "description": "Run 3x-ui on Render Node without credit card",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
 
